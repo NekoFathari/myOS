@@ -1,0 +1,18 @@
+[Unit]
+Description=myOS Home Server & TV Dashboard
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/myos/server
+EnvironmentFile=/opt/myos/.env
+ExecStart=/usr/bin/node /opt/myos/server/src/index.js
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

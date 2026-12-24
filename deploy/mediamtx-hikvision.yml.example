@@ -1,0 +1,22 @@
+# Add to mediamtx.yml on 192.168.1.10 to stream all 6 Hikvision channels from 192.168.1.55
+# Replace DVR_USER and DVR_PASS with the read-only viewer credentials from Hikvision Configuration -> User Management.
+
+paths:
+  cam1:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/102
+    sourceOnDemand: yes
+  cam2:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/202
+    sourceOnDemand: yes
+  cam3:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/302
+    sourceOnDemand: yes
+  cam4:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/402
+    sourceOnDemand: yes
+  cam5:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/502
+    sourceOnDemand: yes
+  cam6:
+    source: rtsp://DVR_USER:DVR_PASS@192.168.1.55:554/Streaming/Channels/602
+    sourceOnDemand: yes

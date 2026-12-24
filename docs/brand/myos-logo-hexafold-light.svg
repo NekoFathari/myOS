@@ -1,0 +1,55 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hfl_a0" x1="36" y1="54" x2="170" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="52%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="hfl_a1" x1="168" y1="78" x2="88" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="hfl_a2" x1="100" y1="180" x2="34" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="hfl_f0" x1="38" y1="56" x2="108" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="hfl_f1" x1="164" y1="86" x2="122" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0E7FF" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#A5B4FC" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="hfl_f2" x1="92" y1="176" x2="46" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="hfl_sr" x1="152" y1="68" x2="152" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="hfl_sbl" x1="88" y1="156" x2="54" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="hfl_stl" x1="52" y1="82" x2="84" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.28"/>
+    </linearGradient></defs>
+  <path d="M 44.61 49.98 L 86.14 26 Q 100 18 113.86 26 L 157.16 51 Q 171.01 59 171.01 75 L 171.01 104.92 L 135.51 102.46 L 135.51 83.5 Q 135.51 79.5 132.04 77.5 L 103.46 61 Q 100 59 96.54 61 L 72.3 74.99 Z" fill="url(#hfl_a0)"/>
+  <path d="M 171.01 77.04 L 171.01 104.92 L 135.51 102.46 L 135.51 88.52 Z" fill="url(#hfl_sr)"/>
+  <path d="M 171.01 77.04 L 171.01 125 Q 171.01 141 157.16 149 L 113.86 174 Q 100 182 86.14 174 L 60.23 159.04 L 80.12 129.52 L 96.54 139 Q 100 141 103.46 139 L 132.04 122.5 Q 135.51 120.5 135.51 116.5 L 135.51 88.52 Z" fill="url(#hfl_a1)"/>
+  <path d="M 84.38 172.98 L 60.23 159.04 L 80.12 129.52 L 92.19 136.49 Z" fill="url(#hfl_sbl)"/>
+  <path d="M 171.01 77.04 L 171.01 125 Q 171.01 141 157.16 149 L 132.04 122.5 Q 135.51 120.5 135.51 116.5 L 135.51 88.52 Z" fill="url(#hfl_f1)"/>
+  <path d="M 84.38 172.98 L 42.84 149 Q 28.99 141 28.99 125 L 28.99 75 Q 28.99 59 42.84 51 L 68.75 36.04 L 84.38 68.02 L 67.96 77.5 Q 64.49 79.5 64.49 83.5 L 64.49 116.5 Q 64.49 120.5 67.96 122.5 L 92.19 136.49 Z" fill="url(#hfl_a2)"/>
+  <path d="M 44.61 49.98 L 68.75 36.04 L 84.38 68.02 L 72.3 74.99 Z" fill="url(#hfl_stl)"/>
+  <path d="M 84.38 172.98 L 42.84 149 Q 28.99 141 28.99 125 L 64.49 116.5 Q 64.49 120.5 67.96 122.5 L 92.19 136.49 Z" fill="url(#hfl_f2)"/>
+  <path d="M 44.61 49.98 L 86.14 26 Q 100 18 113.86 26 L 103.46 61 Q 100 59 96.54 61 L 72.3 74.99 Z" fill="url(#hfl_a0)"/>
+  <path d="M 44.61 49.98 L 86.14 26 Q 100 18 113.86 26 L 103.46 61 Q 100 59 96.54 61 L 72.3 74.99 Z" fill="url(#hfl_f0)"/>
+  <path d="M 44.61 49.98 L 86.14 26 Q 100 18 113.86 26 L 135.51 38.5" stroke="#E0F2FE" stroke-opacity="0.34" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 171.01 77.04 L 171.01 125 Q 171.01 141 157.16 149 L 135.51 161.5" stroke="#E0E7FF" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 84.38 172.98 L 42.84 149 Q 28.99 141 28.99 125 L 28.99 100" stroke="#DDD6FE" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

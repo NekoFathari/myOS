@@ -1,0 +1,12 @@
+{
+  "name": "myos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "myOS - Ambient Glass Home Server & TV Dashboard for 192.168.1.10",
+  "scripts": {
+    "dev": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test && npm --prefix client test"
+  }
+}

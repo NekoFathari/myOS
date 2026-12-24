@@ -1,0 +1,26 @@
+<svg width="64" height="64" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1A30"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="ff0" x1="34" y1="54" x2="170" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="ff1" x1="168" y1="78" x2="88" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="ff2" x1="100" y1="180" x2="34" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="46" fill="url(#bgf)"/>
+  <g transform="translate(14, 14) scale(0.86)">
+    <path d="M 48.87 47.52 L 86.14 26 Q 100 18 113.86 26 L 157.16 51 Q 171.01 59 171.01 75 L 171.01 75.4 L 135.51 87.7 L 135.51 83.5 Q 135.51 79.5 132.04 77.5 L 103.46 61 Q 100 59 96.54 61 L 74.43 73.76 Z" fill="url(#ff0)"/>
+    <path d="M 171.01 81.96 L 171.01 125 Q 171.01 141 157.16 149 L 113.86 174 Q 100 182 86.14 174 L 85.8 173.8 L 92.9 136.9 L 96.54 139 Q 100 141 103.46 139 L 132.04 122.5 Q 135.51 120.5 135.51 116.5 L 135.51 90.98 Z" fill="url(#ff1)"/>
+    <path d="M 80.12 170.52 L 42.84 149 Q 28.99 141 28.99 125 L 28.99 75 Q 28.99 59 42.84 51 L 43.19 50.8 L 71.59 75.4 L 67.96 77.5 Q 64.49 79.5 64.49 83.5 L 64.49 116.5 Q 64.49 120.5 67.96 122.5 L 90.06 135.26 Z" fill="url(#ff2)"/>
+  </g>
+</svg>
